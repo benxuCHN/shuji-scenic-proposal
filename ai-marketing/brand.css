@@ -544,8 +544,8 @@ h4{font-size:18px;line-height:1.45}
 .core-case-featured h4{font-size:1rem}
 .core-case-featured figcaption p{margin-top:6px;color:var(--text-secondary);font-size:.9375rem;line-height:1.7}
 /* Frame the work-list evidence in the preview and link to the full source image. */
-.core-case-preview{display:block;overflow:hidden;aspect-ratio:932/525;border-radius:5px}
-.core-case-preview img{width:217.17%;max-width:none;aspect-ratio:auto;transform:translate(-49.11%,-30.47%)}
+.core-case-preview{display:block;overflow:hidden;aspect-ratio:936/530;border-radius:5px}
+.core-case-preview img{width:213.46%;max-width:none;aspect-ratio:auto;transform:translate(-49.24%,-31.79%)}
 @media(max-width:850px){.core-case-featured{grid-template-columns:1fr}}
 
 /* Close with a genuine in-page next step, no invented application flow. */
