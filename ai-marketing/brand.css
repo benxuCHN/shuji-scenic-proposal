@@ -125,7 +125,7 @@ h4{font-size:18px;line-height:1.45}
 .cooperation-results{display:grid;gap:13px;margin-top:12px;list-style:none}
 .cooperation-results li{display:flex;align-items:flex-start;gap:12px;color:var(--text);font-size:14px;line-height:1.65}
 .cooperation-results .cooperation-check{margin-top:1px}
-.cooperation-closing{display:flex;align-items:center;gap:30px;margin-top:28px;padding:22px 28px;border-radius:12px;color:#fff;background:linear-gradient(90deg,#113d2ff5 5%,#113d2fe8 48%,#113d2f55 100%),url("assets/distribution-landscape-staff.png") center 50%/cover}
+.cooperation-closing{display:flex;align-items:center;gap:30px;margin-top:28px;padding:22px 28px;border-radius:12px;color:#fff;background:linear-gradient(90deg,#113d2ff5 5%,#113d2fe8 48%,#113d2f55 100%),url("assets/preview/distribution-landscape-staff.webp") center 50%/cover}
 .cooperation-closing>svg{flex:0 0 86px;width:86px;height:40px;padding-right:24px;border-right:1px solid #adc1a8;stroke:#c5d6b8;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .cooperation-closing p{font:700 clamp(24px,2.5vw,35px)/1.5 var(--serif);letter-spacing:.03em}
 @media(max-width:1250px) and (min-width:1001px){
@@ -341,7 +341,7 @@ h4{font-size:18px;line-height:1.45}
 .gift-nine img{width:100%;height:auto}
 .gift-phones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch;gap:10px}
 .gift-phone.zoom{display:flex;flex-direction:column;align-items:center;gap:6px;border:0;border-radius:0;background:transparent}
-.gift-phone svg{display:block;width:100%;height:auto;aspect-ratio:53/100;overflow:hidden}
+.gift-phone img{display:block;width:100%;height:auto;aspect-ratio:53/100;overflow:hidden}
 .gift-phone .gift-phone-platform{aspect-ratio:7/1}
 .gift-board figcaption{margin-top:12px;color:var(--text-muted);font-size:10px;line-height:1.6;text-align:center}
 .gift-copy{min-width:0}
@@ -403,9 +403,9 @@ h4{font-size:18px;line-height:1.45}
 .dist-diagram-heading>span{padding:3px 14px;border-radius:20px;background:var(--surface-card);color:var(--primary);font-size:12px;font-weight:600}
 .dist-node{display:flex;position:relative;isolation:isolate;align-items:center;gap:14px;overflow:hidden;min-height:112px;padding:20px;border:1px solid #fff;border-radius:24px;background:#fafbf8;box-shadow:0 7px 14px #194b3909}
 .dist-node::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#fafbf8 8%,#fafbf8e8 42%,#fafbf838 100%),var(--dist-scene) center/cover no-repeat}
-.dist-review{width:78%;min-height:100px;margin-inline:auto;--dist-scene:url("assets/distribution-landscape-review.png")}
-.dist-employee{--dist-scene:url("assets/distribution-landscape-staff.png")}
-.dist-guest{--dist-scene:url("assets/distribution-landscape-guest.png")}
+.dist-review{width:78%;min-height:100px;margin-inline:auto;--dist-scene:url("assets/preview/distribution-landscape-review.webp")}
+.dist-employee{--dist-scene:url("assets/preview/distribution-landscape-staff.webp")}
+.dist-guest{--dist-scene:url("assets/preview/distribution-landscape-guest.webp")}
 .dist-node h4{font-size:19px;line-height:1.4;color:var(--text)}
 .dist-node p{margin-top:4px;font-size:11px;line-height:1.6;color:#425249}
 .dist-tag{display:inline-block;margin-top:9px;padding:2px 12px;border-radius:16px;background:var(--surface-accent);color:var(--primary);font-size:11px}
@@ -704,7 +704,7 @@ h4{font-size:18px;line-height:1.45}
 
 /* Full-card product background with a soft reading area on the left. */
 .dist-review{display:flex;gap:14px;min-height:150px}
-.dist-review::before{inset:0;width:100%;background:linear-gradient(90deg,#fafbf8fa 0%,#fafbf8ed 29%,#fafbf8a6 48%,#fafbf833 65%,transparent 82%),url("assets/distribution-aigc-production.png") center/cover no-repeat}
+.dist-review::before{inset:0;width:100%;background:linear-gradient(90deg,#fafbf8fa 0%,#fafbf8ed 29%,#fafbf8a6 48%,#fafbf833 65%,transparent 82%),url("assets/preview/distribution-aigc-production.webp") center/cover no-repeat}
 .dist-review>div{min-width:0;max-width:64%}
 @media(max-width:700px){
  .dist-review{gap:10px;min-height:150px;padding:16px 12px}
